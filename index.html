@@ -147,7 +147,7 @@ body {
 </head>
 <body>
 <main class="viewer">
-  <img id="scene" alt="Загадочное изображение" />
+  <img id="scene" alt="2/20" />
   <div class="grain"></div>
   <div class="code-dust" id="codeDust"></div>
 
@@ -185,7 +185,7 @@ function imageUrl(n) {
 function showImage(n) {
   if (busy) return;
   busy = true;
-  loading.textContent = "RECEIVING SIGNAL...";
+  loading.textContent = "RFO POD BASE...";
   image.style.opacity = ".12";
 
   const nextImage = new Image();
@@ -196,7 +196,7 @@ function showImage(n) {
     busy = false;
   };
   nextImage.onerror = () => {
-    loading.textContent = "SIGNAL INTERRUPTED — TRY AGAIN";
+    loading.textContent = "SIGNAL ACTIVE - POD BASE ON AFR";
     image.style.opacity = ".55";
     busy = false;
   };
